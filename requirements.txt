@@ -1,0 +1,12 @@
+langchain==0.1.17
+langchain-community==0.0.38
+langchain-openai==0.1.7
+
+chromadb==0.4.24
+
+openai>=1.24.0,<2.0.0
+
+flask
+python-dotenv
+GitPython
+tiktoken
